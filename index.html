@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Nannapaneni Jahnavi</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #eef2f3, #8e9eab);
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1b2a49;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 120px auto 40px;
+      padding: 20px;
+    }
+
+    section {
+      display: none;
+    }
+
+    section.active {
+      display: block;
+      animation: fadeIn 0.5s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      color: #1b2a49;
+      margin-bottom: 15px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 20px;
+      margin-top: 15px;
+    }
+
+    ul li {
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #1b2a49;
+      color: #fff;
+      text-align: center;
+      padding: 10px 0;
+      margin-top: 40px;
+    }
+
+    a {
+      color: #1b2a49;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Nannapaneni Jahnavi</h1>
+  <nav>
+    <a onclick="showSection('about')">About</a>
+    <a onclick="showSection('projects')">Projects</a>
+    <a onclick="showSection('skills')">Skills</a>
+    <a onclick="showSection('certifications')">Certifications</a>
+    <a onclick="showSection('contact')">Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <!-- ABOUT -->
+  <section id="about" class="active">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>
+        I am a Computer Science undergraduate with strong academic interest in
+        Artificial Intelligence, Machine Learning, Computer Vision, and Data Science.
+        My projects focus on applying data-driven and deep learning techniques
+        to real-world problem statements. I aim to pursue a Master’s degree to
+        strengthen my research and technical expertise.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+      <h3>Capstone Project – Pest Detection Using Computer Vision</h3>
+      <p>
+        Developed a computer vision–based system to detect agricultural pests from crop images,
+        enabling early identification and intervention.
+      </p>
+      <p><strong>Technologies:</strong> Python, OpenCV, CNN, TensorFlow</p>
+    </div>
+
+    <div class="card">
+      <h3>K-Means Clustering for Unsupervised Data Grouping</h3>
+      <p>
+        Implemented K-Means clustering to group unlabeled data and analyze patterns
+        in high-dimensional datasets.
+      </p>
+      <p><strong>Technologies:</strong> Python, Scikit-learn, NumPy</p>
+    </div>
+
+    <div class="card">
+      <h3>Fake News Detection using NLP</h3>
+      <p>
+        Built an NLP-based text classification model to identify fake news articles
+        using preprocessing, feature extraction, and supervised learning.
+      </p>
+      <p><strong>Technologies:</strong> Python, NLP, TF-IDF, Scikit-learn</p>
+    </div>
+
+    <div class="card">
+      <h3>Handwritten Digit Recognition using CNN</h3>
+      <p>
+        Developed a CNN model to recognize handwritten digits using the MNIST dataset.
+      </p>
+      <p><strong>Technologies:</strong> TensorFlow, Keras, CNN</p>
+    </div>
+
+    <div class="card">
+      <h3>TripTreasure – Tourism Website</h3>
+      <p>
+        Designed and developed a responsive tourism website featuring destinations,
+        packages, and user-friendly navigation.
+      </p>
+      <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+    </div>
+
+    <div class="card">
+      <h3>Helmet Detection System</h3>
+      <p>
+        Implemented a computer vision model to detect helmet usage from images
+        using image classification techniques.
+      </p>
+      <p><strong>Technologies:</strong> Python, OpenCV</p>
+    </div>
+
+    <div class="card">
+      <h3>Glaucoma Detection Using Retinal Fundus Images</h3>
+      <p>
+        Built a deep learning–based system to detect glaucoma from retinal images
+        using convolutional neural networks.
+      </p>
+      <p><strong>Technologies:</strong> Python, CNN, TensorFlow</p>
+    </div>
+
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Programming Languages:</strong> Python, JavaScript</li>
+        <li><strong>Web Technologies:</strong> HTML, CSS</li>
+        <li><strong>Machine Learning:</strong> K-Means, SVM, Decision Trees, Classification</li>
+        <li><strong>Deep Learning:</strong> CNN, ANN, LSTM, TensorFlow, Keras</li>
+        <li><strong>Natural Language Processing:</strong> Tokenization, TF-IDF, Text Classification</li>
+        <li><strong>Computer Vision:</strong> OpenCV, Image Processing</li>
+        <li><strong>Data Analysis:</strong> Pandas, NumPy, Matplotlib, Seaborn</li>
+        <li><strong>Tools & Platforms:</strong> Git, GitHub, VS Code</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <div class="card">
+      <ul>
+        <li>
+          <strong>Data Analytics Essentials</strong><br />
+          Cisco Networking Academy
+        </li>
+        <li>
+          <strong>Ethical Hacker</strong><br />
+          GITAM University, Bengaluru (Cisco Networking Academy)
+        </li>
+        <li>
+          <strong>Google AI-ML Certification</strong><br />
+          EduSkills – Cohort 12
+        </li>
+        <li>
+          <strong>Altair Data Science Master</strong><br />
+          EduSkills – Cohort 13
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+      <p>Email: <strong>jahnavi.nannapaneni123@gmail.com</strong></p>
+      <p>Location: India</p>
+      <p>
+        GitHub:
+        <a href="https://github.com/jahnavinannapaneni" target="_blank">
+          github.com/jahnavinannapaneni
+        </a>
+      </p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 Nannapaneni Jahnavi. All Rights Reserved.</p>
+</footer>
+
+<script>
+  function showSection(sectionId) {
+    const sections = document.querySelectorAll('section');
+    sections.forEach(section => section.classList.remove('active'));
+    document.getElementById(sectionId).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
